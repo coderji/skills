@@ -1,5 +1,5 @@
 ---
-name: android-anr
+name: android-anr-analysis
 description: Analyzes Android ANR (Application Not Responding) using logcat, bugreport, and trace files. Use when the user provides ANR logs, bugreport, traces, or asks why an app is not responding, ANR cause, or how to analyze ANR.
 ---
 
